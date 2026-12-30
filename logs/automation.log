@@ -1,0 +1,9 @@
+15:51:13.766 [main] ERROR testCases.TC001_AccountRegistrationTest - test failed--
+15:51:13.798 [main] DEBUG testCases.TC001_AccountRegistrationTest - debuged case
+15:51:26.530 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC_002_LoginTest *****
+15:51:29.574 [main] INFO  testCases.TC002_LoginTest - ****** Finished TC_002_LoginTest *****
+15:56:27.418 [main] DEBUG org.testng.TestNG - suiteXmlPath: "C:\Users\YAn714\eclipse-workspace\OpencartV121\master.xml"
+15:56:48.080 [main] ERROR testCases.TC001_AccountRegistrationTest - test failed--
+15:56:48.081 [main] DEBUG testCases.TC001_AccountRegistrationTest - debuged case
+15:56:59.919 [main] INFO  testCases.TC002_LoginTest - ****** Starting TC_002_LoginTest *****
+15:57:05.027 [main] INFO  testCases.TC002_LoginTest - ****** Finished TC_002_LoginTest *****
